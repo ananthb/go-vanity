@@ -4,7 +4,7 @@ Vanity import paths for Go modules, as a Cloudflare Worker written in Go.
 
 `import "go.example.com/foo"` instead of `github.com/me/foo`.
 
-Use your domains instead of [coupl(_e_)ing your code to GitHub](https://iain.rocks/blog/dont-couple-your-go-code-to-github).
+Use your domains instead of [coupling your code to GitHub](https://iain.rocks/blog/dont-couple-your-go-code-to-github).
 
 It is a `net/http` handler compiled with TinyGo and served through
 [workers-go](https://github.com/syumai/workers-go).
